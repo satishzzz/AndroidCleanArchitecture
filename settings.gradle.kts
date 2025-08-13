@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ComposeCleanArchitecture"
+rootProject.name = "AndroidCleanArchitecture"
 include(":app")
  
